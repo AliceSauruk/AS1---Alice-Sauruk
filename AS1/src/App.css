@@ -1,0 +1,29 @@
+.container {
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  width: 220px;
+  gap: 5px;
+}
+
+.formulario button {
+  width: 80px;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.sucesso {
+  margin-top: 30px;
+  font-size: 20px;
+  color: black;
+}
+
+.erro {
+  margin-top: 30px;
+  font-size: 20px;
+  color: black;
+}
